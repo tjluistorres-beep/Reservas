@@ -1,0 +1,141 @@
+/* ======== ESTILO GENERAL ======== */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+h2, h3 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* ======== CONTENEDOR PRINCIPAL ======== */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* ======== BOTONES ======== */
+button, .btn {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s all ease-in-out;
+}
+
+/* Principal */
+.btn-primary {
+  background: #1976d2;
+  color: white;
+}
+.btn-primary:hover {
+  background: #0d57a1;
+}
+
+/* Secundario */
+.btn-secondary {
+  background: #e0e0e0;
+}
+.btn-secondary:hover {
+  background: #c2c2c2;
+}
+
+/* Eliminar */
+.btn-danger {
+  background: #d32f2f;
+  color: white;
+}
+.btn-danger:hover {
+  background: #9a2121;
+}
+
+/* Editar */
+.btn-warning {
+  background: #fbc02d;
+}
+.btn-warning:hover {
+  background: #d9a622;
+}
+
+/* ======== FORMULARIO ======== */
+form {
+  background: #fff;
+  padding: 20px;
+  margin-top: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+form label {
+  font-weight: bold;
+  margin-top: 10px;
+  display: block;
+}
+
+form input, form textarea, form select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-top: 5px;
+  margin-bottom: 10px;
+}
+
+form input:focus, form textarea:focus {
+  outline: none;
+  border-color: #1976d2;
+  box-shadow: 0 0 4px rgba(25,118,210,0.4);
+}
+
+/* ======== TABLA ======== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+table thead {
+  background: #1976d2;
+  color: white;
+}
+
+table th, table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+table tr:hover {
+  background: #f1f1f1;
+}
+
+/* ======== HEADER SUPERIOR ======== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.header .user {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.header button {
+  margin-left: 10px;
+}
+
